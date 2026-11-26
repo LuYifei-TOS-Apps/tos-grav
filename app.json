@@ -1,0 +1,33 @@
+{
+  "id": "grav",
+  "recipe": "grav-v1",
+  "version": "2.2.35.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-grav#readme",
+  "official": "https://getgrav.org/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Grav",
+      "auth": "Grav contributors",
+      "descript": "Run a file-based content management system for Markdown sites.",
+      "important": "Site and administrator setup on port 19178. Back up the app configuration volume.",
+      "release_note": "First TOS release with Markdown pages and the administration interface."
+    },
+    "zh-cn": {
+      "name": "Grav",
+      "auth": "Grav contributors",
+      "descript": "运行基于文件的内容管理系统，发布 Markdown 网站。",
+      "important": "网站和管理员设置使用 19178 端口。请备份应用配置卷。",
+      "release_note": "首次发布 TOS 版本，提供 Markdown 页面和后台管理。"
+    },
+    "zh-hk": {
+      "name": "Grav",
+      "auth": "Grav contributors",
+      "descript": "執行以檔案為基礎的內容管理系統，發佈 Markdown 網站。",
+      "important": "網站及管理員設定使用 19178 連接埠。請備份應用程式設定卷。",
+      "release_note": "首次發佈 TOS 版本，提供 Markdown 頁面及管理後台。"
+    }
+  }
+}
